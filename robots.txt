@@ -3,3 +3,4 @@ Disallow: /note/
 Disallow: /sakusen/
 Disallow: /yomu/
 Disallow: /seminar/
+Disallow: /z1217/
